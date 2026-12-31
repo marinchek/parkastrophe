@@ -1,0 +1,26 @@
+@font-face { font-family: "Baloo 2"; font-weight: 400 800; font-display: swap; src: url("fonts/Baloo2.ttf") format("truetype"); }
+:root { --ink: #2b2a5c; --soft: #5d5c86; --coral: #ff5f57; --yellow: #ffc928; --teal: #15b39f; --violet: #8b56f0; --board: #f3e3c8; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 500 18px/1.55 "Baloo 2", system-ui, sans-serif; color: var(--ink); background: var(--board) radial-gradient(circle, #dcc6a2 0 3px, transparent 3.5px) 0 0 / 34px 34px; }
+a { color: #6a37d6; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; border-radius: 6px; }
+.top { max-width: 860px; margin: 0 auto; padding: 22px 18px 6px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; padding: 8px 18px 8px 8px; background: #fff; border-radius: 18px; font-size: 24px; font-weight: 800; color: var(--ink); text-decoration: none; box-shadow: 0 5px 0 #d8c6a8; }
+.brand img { border-radius: 11px; display: block; }
+main { max-width: 860px; margin: 18px auto 40px; padding: 0 18px; }
+.card { background: #fff; border-radius: 26px; padding: 26px clamp(18px, 4vw, 40px); box-shadow: 0 7px 0 #d8c6a8; margin-bottom: 24px; overflow-wrap: anywhere; }
+.hero { background: var(--coral); color: #fff; box-shadow: 0 7px 0 #d23f3a; }
+h1 { font-size: clamp(32px, 6vw, 50px); line-height: 1.08; font-weight: 800; margin: 0 0 10px; text-wrap: balance; }
+h2 { font-size: 27px; line-height: 1.2; font-weight: 800; margin: 30px 0 8px; }
+.card > h2:first-child { margin-top: 0; }
+p { margin: 0 0 14px; }
+.hero p { font-size: 20px; font-weight: 600; margin: 0; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-bottom: 24px; }
+.shots img { width: 100%; height: auto; display: block; border-radius: 16px; box-shadow: 0 5px 0 #d8c6a8; }
+details { border-top: 2px solid #efe6d6; padding: 12px 0; }
+summary { cursor: pointer; font-weight: 700; font-size: 20px; }
+details p { margin: 8px 0 4px; }
+li { margin-bottom: 8px; }
+.small { color: var(--soft); font-size: 16px; }
+footer { max-width: 860px; margin: 0 auto; padding: 0 18px 40px; font-size: 16px; }
+footer a { margin-right: 18px; }
